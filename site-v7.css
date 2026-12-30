@@ -166,3 +166,17 @@ footer { padding: 24px 0; border-top: 1px solid #ddd; }
   .record-section { grid-template-columns: 184px minmax(0,1fr); column-gap: 30px; }
 }
 .paper .author { display: inline-block; max-width: 100%; }
+
+/* Direct links to each part of Academic Activities. */
+.activity-heading {
+  display: flex; flex-wrap: wrap; justify-content: space-between;
+  align-items: baseline; gap: 12px 28px; padding-top: 52px;
+}
+.activity-heading h1 { margin: 0; }
+.activity-heading nav { display: flex; gap: 20px; font-size: 1rem; }
+.activity-heading nav a { color: #444; }
+.activity-heading + section { padding-top: 40px; }
+@media (max-width:760px) {
+  .activity-heading { padding-top: 36px; }
+  .activity-heading + section { padding-top: 32px; }
+}
