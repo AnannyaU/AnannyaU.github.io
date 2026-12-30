@@ -111,3 +111,43 @@ footer { padding: 24px 0; }
   nav a { font-size: .85rem; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
+
+/* Group links with their publication or event. */
+.resources { display: inline-flex; align-items: baseline; flex-wrap: wrap; column-gap: .62rem; row-gap: 2px; }
+.resources a { font-size: .9525rem; color: #343434; line-height: 1.65; white-space: nowrap; text-decoration: none; }
+.resources a:hover, .resources a:focus-visible { color: #000; text-decoration: underline; }
+.pubs li::marker { font-variant-numeric: tabular-nums; color: #686868; font-size: 1rem; }
+.paper { line-height: 1.52; }
+.paper > b { font-size: 1.16rem; letter-spacing: -.01em; }
+.paper .authors { margin-top: 3px; font-size: 1.06rem; color: #333; }
+.paper .edition { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 3px 20px; margin-top: 4px; }
+.paper .edition em { font-size: 1.0125rem; color: #585858; }
+.paper .edition .resources { font-size: 1rem; }
+#publications h3 { margin: 24px 0 20px; }
+#publications .note { margin-bottom: 28px; }
+
+/* Place the entry title first, with its location and date together. */
+.record-section { display: grid; grid-template-columns: 158px minmax(0,1fr); column-gap: 28px; align-items: start; }
+.record-section h2 { font-size: 1.82rem; line-height: 1.16; margin: -3px 0 0; }
+.records { margin: 0; padding: 0; list-style: none; }
+.record { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: baseline; gap: 0 16px; }
+.record + .record { margin-top: 19px; padding-top: 19px; border-top: 1px solid #e5e5e5; }
+.record h3 { font: 700 1.18rem/1.36 "Lato",Arial,sans-serif; letter-spacing: -.01em; margin: 0; text-wrap: pretty; }
+.record .meta { color: #5b5b5b; font-size: 1rem; line-height: 1.5; margin: 4px 0 0; }
+.record .date { font-size: inherit; color: inherit; white-space: nowrap; }
+.record .description { margin: 8px 0 0; font-size: 1.0625rem; line-height: 1.52; text-wrap: pretty; }
+.record .resources { justify-self: end; justify-content: end; }
+@media (max-width:880px) {
+  .record-section { display: block; }
+  .record-section h2 { font-size: 1.7rem; margin: 0 0 24px; }
+}
+@media (max-width:660px) {
+  .record { display: block; }
+  .record h3, .paper > b { font-size: 1.1rem; }
+  .record .resources { margin-top: 5px; justify-content: start; }
+  .record .description, .paper .authors { font-size: 1rem; }
+  .record .meta, .paper .edition em { font-size: .955rem; }
+  .paper .edition { flex-direction: column; gap: 4px; }
+  .pubs { padding-left: 21px; }
+  .pubs li { padding-left: 4px; }
+}
