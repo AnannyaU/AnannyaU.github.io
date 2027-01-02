@@ -4,8 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anannya Upasana</title>
-  <link rel="stylesheet" href="site-v8.css">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="site-v8.css?v=9">
   <script src="nav.js" defer></script>
+  <script src="untangle.js" defer></script>
   <script>
     // Redirect saved links to the former single-page sections.
     function openSection() {
@@ -51,6 +53,19 @@
   </div>
   <img class="portrait" src="Anannya_Upasana_Portrait.png" width="614" height="614" alt="Anannya Upasana">
 </section>
+<figure class="untangle" id="untangle" hidden>
+  <div class="graph" role="group" aria-label="Untangle the graph" aria-describedby="graph-help">
+    <svg viewBox="0 0 208 144" aria-hidden="true"></svg>
+  </div>
+  <figcaption>
+    <span class="graph-title" aria-live="polite">getting my life together</span>
+    <span class="graph-actions">
+      <span class="graph-hint" role="status">Drag the dots until no lines cross.</span>
+      <button type="button" hidden>Reset</button>
+    </span>
+    <span id="graph-help" class="visually-hidden">Drag dots until no lines cross. You can also select two dots to swap them, or focus a dot and move it with the arrow keys.</span>
+  </figcaption>
+</figure>
 </main>
 <footer>
   <div class="wrap foot">
